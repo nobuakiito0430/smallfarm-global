@@ -1,1 +1,150 @@
-[]
+[
+  {
+    "title": "World Food Programme Executive Director Calls for Investment in Food Security as Foundation for Stability in Haiti",
+    "source": "ReliefWeb Agriculture",
+    "date": "2026-12-18",
+    "source_url": "https://reliefweb.int/report/haiti/world-food-programme-executive-director-calls-investment-food-security-foundation-stability-haiti",
+    "summary_ja": "ハイチにおいて、WFPは学校給食プログラムを通じて地元農家の作物を調達し、65,000人以上の小規模農家に安定した市場を提供している。この取り組みは、農村コミュニティの経済的機会を創出し、人道支援への依存を低減させることを目的としている。",
+    "summary_en": "In Haiti, the WFP supports over 65,000 smallholder farmers by providing a reliable market for their produce through a school meals programme. This initiative aims to stimulate the local economy and reduce reliance on humanitarian assistance by driving the recovery of food-producing communities.",
+    "tags": [
+      "Haiti",
+      "WFP",
+      "Smallholder farmers",
+      "Food security",
+      "School meals"
+    ],
+    "bottlenecks": [
+      {
+        "category": "market_access",
+        "description": "暴力の影響を受ける地域において、農民が農地や市場へ安全にアクセスすることが課題となっている。",
+        "severity": "high",
+        "evidence_quote": "Families must be able to put food on the table, send their children school, earn a living, and safely access their land and markets when farming",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [
+      {
+        "category": "market_linkage",
+        "description": "学校給食プログラムによる地元農産物の調達が、小規模農家への安定した市場提供と経済活性化に貢献している。",
+        "evidence_quote": "In fact, nearly three quarters of meals served through WFP’s programme are locally produced, stimulating the economy and providing a reliable market for more than 65,000 smallholder farmers.",
+        "is_explicit": true
+      }
+    ],
+    "ai_confidence": 91,
+    "analyzed_at": "2026-12-22T02:36:02.440252"
+  },
+  {
+    "title": "Namibia: Project highlights - Emergency response to enhance resilience and mitigate climate-induced impacts on livelihoods, food and nutrition security of the most vulnerable households in Namibia (OSRO/NAM/024/JPN)",
+    "source": "ReliefWeb Agriculture",
+    "date": "2026-12-16",
+    "source_url": "https://reliefweb.int/report/namibia/namibia-project-highlights-emergency-response-enhance-resilience-and-mitigate-climate-induced-impacts-livelihoods-food-and-nutrition-security-most-vulnerable-households-namibia-osronam024jpn",
+    "summary_ja": "ナミビアにおいてFAOは、脆弱な世帯のレジリエンスと生計向上を目的に、農業資材の提供、小規模園芸振興（SHEP）アプローチの導入、および技術指導を実施しました。本プロジェクトでは、気候変動への適応と農業普及サービスの効果向上に重点を置いています。",
+    "summary_en": "In Namibia, the FAO implemented a project to enhance resilience and diversify livelihoods by distributing agricultural inputs and institutionalizing Farmer Field School (FFS) and Smallholder Horticulture Empowerment and Promotion (SHEP) approaches. The project focused on climate-smart agriculture and strengthening the quality and effectiveness of agricultural advisory services.",
+    "tags": [
+      "Namibia",
+      "SHEP",
+      "Climate-smart agriculture",
+      "FAO",
+      "Smallholder farmers"
+    ],
+    "bottlenecks": [],
+    "success_factors": [
+      {
+        "category": "institutional_integration",
+        "description": "普及指導員の研修を通じた、SHEP等のアプローチの組織的な制度化。",
+        "evidence_quote": "Scaled up and institutionalized Farmer Field School (FFS) and Smallholder Horticulture Empowerment and Promotion (SHEP) approaches, training 75 agricultural extension staff",
+        "is_explicit": true
+      },
+      {
+        "category": "public_private",
+        "description": "農業普及マニュアルや戦略の改訂・普及による、普及サービスの質向上。",
+        "evidence_quote": "Supported the review, update and dissemination of agricultural extension manuals, extension strategy, and other agriculture education materials and tools to improve the quality and effectiveness of agricultural advisory services.",
+        "is_explicit": true
+      }
+    ],
+    "ai_confidence": 95,
+    "analyzed_at": "2026-12-22T02:36:06.390384"
+  },
+  {
+    "title": "World Bank Group Approves $150 Million in IDA Grants to Boost Health, Food Security and Resilience in South Sudan",
+    "source": "ReliefWeb Agriculture",
+    "date": "2026-12-16",
+    "source_url": "https://reliefweb.int/report/south-sudan/world-bank-group-approves-150-million-ida-grants-boost-health-food-security-and-resilience-south-sudan",
+    "summary_ja": "世界銀行は南スーダンに対し、小規模農家の食料安全保障と生計を支援する「Resilient Agricultural Livelihoods Project (RALP)」などを含む1億5000万ドルの追加資金提供を承認しました。本プロジェクトは、農業サービスや生計支援を通じて旱魃の影響を受ける約20万人に裨益し、戦略的な穀物備蓄の構築を支援します。",
+    "summary_en": "The World Bank approved $150 million in additional financing for South Sudan, including the Resilient Agricultural Livelihoods Project (RALP) to support smallholder farmers through agricultural services and livelihoods assistance. This initiative aims to benefit approximately 200,000 people in drought-affected communities and support a pilot Strategic Grain Reserve.",
+    "tags": [
+      "South Sudan",
+      "World Bank",
+      "Smallholder farmers",
+      "Food security",
+      "RALP"
+    ],
+    "bottlenecks": [
+      {
+        "category": "climate_risk",
+        "description": "旱魃や洪水などの自然災害が食料安全保障と生計を圧迫している。",
+        "severity": "high",
+        "evidence_quote": "Conflict, displacement, recurring floods and food insecurity are putting essential services and livelihoods under severe strain across South Sudan.",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [
+      {
+        "category": "institutional_integration",
+        "description": "政府のオーナーシップを高め、実績に基づいた資金提供を行うことで、政府によるサービス提供のコミットメントを強化する。",
+        "evidence_quote": "The financing will sustain access to essential health services, support livelihoods, and improve local infrastructure while also incentivizing increased Government commitment to service delivery by linking financing to Government actions.",
+        "is_explicit": true
+      },
+      {
+        "category": "market_linkage",
+        "description": "独自に検証されたマイルストーンの設定とカウンターパート資金の活用が、戦略的穀物備蓄を支える。",
+        "evidence_quote": "Under RALP, independently verified milestones and counterpart funding will underpin the Strategic Grain Reserve.",
+        "is_explicit": true
+      }
+    ],
+    "ai_confidence": 93,
+    "analyzed_at": "2026-12-22T02:36:10.318845"
+  },
+  {
+    "title": "Uganda Key Message Update: Crisis (IPC Phase 3) persists in Karamoja despite late rains improving livestock conditions, November 2026 - May 2027",
+    "source": "ReliefWeb Agriculture",
+    "date": "2026-12-03",
+    "source_url": "https://reliefweb.int/report/uganda/uganda-key-message-update-crisis-ipc-phase-3-persists-karamoja-despite-late-rains-improving-livestock-conditions-november-2026-may-2027",
+    "summary_ja": "ウガンダのカラモジャ地域等では、乾燥による作物被害と難民居住地における土地不足が小規模農家の自立を阻害しており、食料支援が必要な状況が続いている。一部の降雨改善により野菜生産や牧畜条件は微増しているものの、根本的な商業的農業化への課題は依然として大きい。",
+    "summary_en": "In Uganda's Karamoja and refugee settlements, smallholder self-reliance is constrained by crop losses due to drought, limited landholdings, and market competition. While recent rainfall has facilitated some vegetable garden production, crisis-level food insecurity persists due to structural barriers.",
+    "tags": [
+      "Uganda",
+      "Karamoja",
+      "Food Security",
+      "Smallholder",
+      "Self-reliance",
+      "Refugee"
+    ],
+    "bottlenecks": [
+      {
+        "category": "climate_risk",
+        "description": "長引く乾燥と土壌水分不足により、降雨があっても作物生産の改善が限定的である。",
+        "severity": "high",
+        "evidence_quote": "Elevated rainfall is expected to continue through December, though is unlikely to significantly improve crop production, as soil moisture deficits are expected to persist through February.",
+        "is_explicit": true
+      },
+      {
+        "category": "market_access",
+        "description": "難民居住地において、土地の狭小とホストコミュニティとの就労機会を巡る競争が自立の障壁となっている。",
+        "severity": "high",
+        "evidence_quote": "Crisis (IPC Phase 3) outcomes are expected to persist across refugee settlements, driven by continued barriers to self-reliance, including small landholdings and high competition for work opportunities with host communities.",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [
+      {
+        "category": "market_linkage",
+        "description": "イギリスのRESETプログラムを通じた支援強化により、難民の自立と生計向上が推進されている。",
+        "evidence_quote": "In November, the United Kingdom's RESET Programme strengthened the focus on self-reliance livelihoods and promoting self-reliance among refugees",
+        "is_explicit": true
+      }
+    ],
+    "ai_confidence": 86,
+    "analyzed_at": "2026-12-22T02:36:14.476790"
+  }
+]

@@ -2012,5 +2012,529 @@
     "ai_confidence": 89,
     "last_updated": "2026-10-21",
     "coordinates": null
+  },
+  {
+    "id": "emergency-response-to-enhance-",
+    "name": "Emergency response to enhance resilience and mitigate climate-induced impacts on livelihoods, food and nutrition security of the most vulnerable households in Namibia (OSRO/NAM/024/JPN)",
+    "name_ja": "Emergency response to enhance resilience and mitigate climate-induced impacts on livelihoods, food and nutrition security of the most vulnerable households in Namibia (OSRO/NAM/024/JPN)",
+    "country": [
+      "Namibia"
+    ],
+    "country_ja": [
+      "Namibia"
+    ],
+    "region": "Sub-Saharan Africa",
+    "flag": "🌍",
+    "implementer": "Food and Agriculture Organization of the United Nations",
+    "start_year": null,
+    "end_year": null,
+    "status": "active",
+    "approach": [
+      "market-oriented",
+      "input-market",
+      "climate-smart"
+    ],
+    "approach_ja": [
+      "market-oriented",
+      "input-market",
+      "climate-smart"
+    ],
+    "target_crops": [
+      "cabbage",
+      "carrot",
+      "cucumber",
+      "lettuce",
+      "onion",
+      "green pepper",
+      "pumpkin",
+      "squash",
+      "tomato",
+      "watermelon"
+    ],
+    "climate_relevance": "high",
+    "description_en": "In Namibia, the FAO implemented a project to enhance resilience and diversify livelihoods by distributing agricultural inputs and institutionalizing Farmer Field School (FFS) and Smallholder Horticulture Empowerment and Promotion (SHEP) approaches. The project focused on climate-smart agriculture and strengthening the quality and effectiveness of agricultural advisory services.",
+    "description_ja": "ナミビアにおいてFAOは、脆弱な世帯のレジリエンスと生計向上を目的に、農業資材の提供、小規模園芸振興（SHEP）アプローチの導入、および技術指導を実施しました。本プロジェクトでは、気候変動への適応と農業普及サービスの効果向上に重点を置いています。",
+    "outcomes": {
+      "income_change_pct": null,
+      "participants": "1 559 households",
+      "key_result": "75 agricultural extension staff and 286 smallholder farmers were trained in climate-smart agriculture through scaled-up FFS and SHEP approaches."
+    },
+    "bottlenecks": [],
+    "success_factors": [
+      {
+        "category": "institutional_integration",
+        "description": "普及指導員の研修を通じた、SHEP等のアプローチの組織的な制度化。",
+        "evidence_quote": "Scaled up and institutionalized Farmer Field School (FFS) and Smallholder Horticulture Empowerment and Promotion (SHEP) approaches, training 75 agricultural extension staff",
+        "is_explicit": true
+      },
+      {
+        "category": "public_private",
+        "description": "農業普及マニュアルや戦略の改訂・普及による、普及サービスの質向上。",
+        "evidence_quote": "Supported the review, update and dissemination of agricultural extension manuals, extension strategy, and other agriculture education materials and tools to improve the quality and effectiveness of agricultural advisory services.",
+        "is_explicit": true
+      }
+    ],
+    "tags": [
+      "Namibia",
+      "SHEP",
+      "Climate-smart agriculture",
+      "FAO",
+      "Smallholder farmers"
+    ],
+    "source_url": "https://reliefweb.int/report/namibia/namibia-project-highlights-emergency-response-enhance-resilience-and-mitigate-climate-induced-impacts-livelihoods-food-and-nutrition-security-most-vulnerable-households-namibia-osronam024jpn",
+    "ai_confidence": 95,
+    "last_updated": "2026-12-22",
+    "coordinates": null
+  },
+  {
+    "id": "resilient-agricultural-livelih",
+    "name": "Resilient Agricultural Livelihoods Project (RALP)",
+    "name_ja": "Resilient Agricultural Livelihoods Project (RALP)",
+    "country": [
+      "South Sudan"
+    ],
+    "country_ja": [
+      "South Sudan"
+    ],
+    "region": "Other",
+    "flag": "🌍",
+    "implementer": "Ministry of Agriculture and Food Security (working with FAO)",
+    "start_year": null,
+    "end_year": null,
+    "status": "active",
+    "approach": [
+      "input-market",
+      "climate-smart"
+    ],
+    "approach_ja": [
+      "input-market",
+      "climate-smart"
+    ],
+    "target_crops": [],
+    "climate_relevance": "high",
+    "description_en": "The World Bank approved $150 million in additional financing for South Sudan, including the Resilient Agricultural Livelihoods Project (RALP) to support smallholder farmers through agricultural services and livelihoods assistance. This initiative aims to benefit approximately 200,000 people in drought-affected communities and support a pilot Strategic Grain Reserve.",
+    "description_ja": "世界銀行は南スーダンに対し、小規模農家の食料安全保障と生計を支援する「Resilient Agricultural Livelihoods Project (RALP)」などを含む1億5000万ドルの追加資金提供を承認しました。本プロジェクトは、農業サービスや生計支援を通じて旱魃の影響を受ける約20万人に裨益し、戦略的な穀物備蓄の構築を支援します。",
+    "outcomes": {
+      "income_change_pct": null,
+      "participants": "approximately 200,000",
+      "key_result": "The project will strengthen food security and crisis preparedness, and support a pilot Strategic Grain Reserve for drought-affected communities."
+    },
+    "bottlenecks": [
+      {
+        "category": "climate_risk",
+        "description": "旱魃や洪水などの自然災害が食料安全保障と生計を圧迫している。",
+        "severity": "high",
+        "evidence_quote": "Conflict, displacement, recurring floods and food insecurity are putting essential services and livelihoods under severe strain across South Sudan.",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [
+      {
+        "category": "institutional_integration",
+        "description": "政府のオーナーシップを高め、実績に基づいた資金提供を行うことで、政府によるサービス提供のコミットメントを強化する。",
+        "evidence_quote": "The financing will sustain access to essential health services, support livelihoods, and improve local infrastructure while also incentivizing increased Government commitment to service delivery by linking financing to Government actions.",
+        "is_explicit": true
+      },
+      {
+        "category": "market_linkage",
+        "description": "独自に検証されたマイルストーンの設定とカウンターパート資金の活用が、戦略的穀物備蓄を支える。",
+        "evidence_quote": "Under RALP, independently verified milestones and counterpart funding will underpin the Strategic Grain Reserve.",
+        "is_explicit": true
+      }
+    ],
+    "tags": [
+      "South Sudan",
+      "World Bank",
+      "Smallholder farmers",
+      "Food security",
+      "RALP"
+    ],
+    "source_url": "https://reliefweb.int/report/south-sudan/world-bank-group-approves-150-million-ida-grants-boost-health-food-security-and-resilience-south-sudan",
+    "ai_confidence": 93,
+    "last_updated": "2026-12-22",
+    "coordinates": null
+  },
+  {
+    "id": "reset-programme",
+    "name": "RESET Programme",
+    "name_ja": "RESET Programme",
+    "country": [
+      "Uganda"
+    ],
+    "country_ja": [
+      "Uganda"
+    ],
+    "region": "Sub-Saharan Africa",
+    "flag": "🌍",
+    "implementer": "United Kingdom",
+    "start_year": null,
+    "end_year": null,
+    "status": "active",
+    "approach": [
+      "market-oriented"
+    ],
+    "approach_ja": [
+      "market-oriented"
+    ],
+    "target_crops": [
+      "vegetables"
+    ],
+    "climate_relevance": "high",
+    "description_en": "In Uganda's Karamoja and refugee settlements, smallholder self-reliance is constrained by crop losses due to drought, limited landholdings, and market competition. While recent rainfall has facilitated some vegetable garden production, crisis-level food insecurity persists due to structural barriers.",
+    "description_ja": "ウガンダのカラモジャ地域等では、乾燥による作物被害と難民居住地における土地不足が小規模農家の自立を阻害しており、食料支援が必要な状況が続いている。一部の降雨改善により野菜生産や牧畜条件は微増しているものの、根本的な商業的農業化への課題は依然として大きい。",
+    "outcomes": {
+      "income_change_pct": null,
+      "participants": null,
+      "key_result": "増大した降雨が野菜栽培を促進し、牧畜のための放牧条件をわずかに改善させた。"
+    },
+    "bottlenecks": [
+      {
+        "category": "climate_risk",
+        "description": "長引く乾燥と土壌水分不足により、降雨があっても作物生産の改善が限定的である。",
+        "severity": "high",
+        "evidence_quote": "Elevated rainfall is expected to continue through December, though is unlikely to significantly improve crop production, as soil moisture deficits are expected to persist through February.",
+        "is_explicit": true
+      },
+      {
+        "category": "market_access",
+        "description": "難民居住地において、土地の狭小とホストコミュニティとの就労機会を巡る競争が自立の障壁となっている。",
+        "severity": "high",
+        "evidence_quote": "Crisis (IPC Phase 3) outcomes are expected to persist across refugee settlements, driven by continued barriers to self-reliance, including small landholdings and high competition for work opportunities with host communities.",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [
+      {
+        "category": "market_linkage",
+        "description": "イギリスのRESETプログラムを通じた支援強化により、難民の自立と生計向上が推進されている。",
+        "evidence_quote": "In November, the United Kingdom's RESET Programme strengthened the focus on self-reliance livelihoods and promoting self-reliance among refugees",
+        "is_explicit": true
+      }
+    ],
+    "tags": [
+      "Uganda",
+      "Karamoja",
+      "Food Security",
+      "Smallholder",
+      "Self-reliance",
+      "Refugee"
+    ],
+    "source_url": "https://reliefweb.int/report/uganda/uganda-key-message-update-crisis-ipc-phase-3-persists-karamoja-despite-late-rains-improving-livestock-conditions-november-2026-may-2027",
+    "ai_confidence": 86,
+    "last_updated": "2026-12-22",
+    "coordinates": null
+  },
+  {
+    "id": "wfp-côte-d’ivoire-women-adapt-",
+    "name": "WFP Côte d’Ivoire Women Adapt Project",
+    "name_ja": "WFP Côte d’Ivoire Women Adapt Project",
+    "country": [
+      "Côte d'Ivoire"
+    ],
+    "country_ja": [
+      "Côte d'Ivoire"
+    ],
+    "region": "Other",
+    "flag": "🌍",
+    "implementer": "World Food Programme",
+    "start_year": null,
+    "end_year": null,
+    "status": "active",
+    "approach": [
+      "climate-smart"
+    ],
+    "approach_ja": [
+      "climate-smart"
+    ],
+    "target_crops": [
+      "maize",
+      "millet",
+      "sorghum"
+    ],
+    "climate_relevance": "high",
+    "description_en": "In the Poro region of Côte d'Ivoire, climate shocks such as erratic rainfall and rising temperatures are reducing agricultural productivity for rain-fed farming. Women farmers face systemic barriers in accessing land, water, financial services, and climate information, which hinders their ability to build resilient livelihoods.",
+    "description_ja": "コートジボワール・ポロ地域において、気候変動による干ばつや気温上昇が雨水依存型の農業生産性を低下させている。特に女性農家は、土地、水、金融サービス、気候情報へのアクセスにおける構造的な障壁に直面しており、生計の維持と適応能力の向上が課題となっている。",
+    "outcomes": {
+      "income_change_pct": null,
+      "participants": null,
+      "key_result": null
+    },
+    "bottlenecks": [
+      {
+        "category": "gender",
+        "description": "女性農家は土地、水、金融サービス、気候情報へのアクセスにおいて構造的な障壁に直面している。",
+        "severity": "high",
+        "evidence_quote": "Women farmers, who play a central role in local food systems, continue to face systemic barriers to accessing land, water, financial services, and climate information.",
+        "is_explicit": true
+      },
+      {
+        "category": "climate_risk",
+        "description": "不規則な降雨パターンや干ばつ、気温上昇が農業生産性を低下させている。",
+        "severity": "high",
+        "evidence_quote": "Since the 1980s, this region has experienced erratic rainfall patterns, resulting in repeated drought episodes and a gradual decline in average annual precipitation.",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [],
+    "tags": [
+      "Côte d'Ivoire",
+      "Climate Change",
+      "Smallholder Farmers",
+      "Women",
+      "WFP",
+      "Poro Region"
+    ],
+    "source_url": "https://reliefweb.int/report/cote-divoire/wfp-cote-divoire-women-adapt-project-november-2026-enfr",
+    "ai_confidence": 93,
+    "last_updated": "2026-12-22",
+    "coordinates": null
+  },
+  {
+    "id": "khairat-sudan-transition-to-ag",
+    "name": "KHAIRAT (Sudan Transition to Agriculture Recovery and Resilience Project)",
+    "name_ja": "KHAIRAT (Sudan Transition to Agriculture Recovery and Resilience Project)",
+    "country": [
+      "Sudan"
+    ],
+    "country_ja": [
+      "Sudan"
+    ],
+    "region": "MENA",
+    "flag": "🌍",
+    "implementer": "World Food Programme (WFP)",
+    "start_year": null,
+    "end_year": null,
+    "status": "active",
+    "approach": [
+      "value-chain"
+    ],
+    "approach_ja": [
+      "value-chain"
+    ],
+    "target_crops": [],
+    "climate_relevance": "medium",
+    "description_en": "The KHAIRAT Project aims to restore agricultural production and strengthen value chains in Sudan's Al Jazirah State, which has been disrupted by conflict. The project supports connections between producers and markets, with a focus on smallholder farmers and vulnerable groups.",
+    "description_ja": "KHAIRATプロジェクトは、スーダンのアル・ジャジーラ州において紛争で損傷した農業インフラやバリューチェーンを回復させることを目的としています。小規模農家を含む生産者と市場の接続を強化し、農業生産の再開と価値付加を支援します。",
+    "outcomes": {
+      "income_change_pct": null,
+      "participants": null,
+      "key_result": "農業生産の回復、作物・家畜バリューチェーンの強化、および灌漑インフラとコミュニティベースの市場アクセス強化を目指す。"
+    },
+    "bottlenecks": [
+      {
+        "category": "institutional",
+        "description": "紛争による農業インフラの損傷や資産の喪失、市場サービスの停止が農業再開の障害となっている。",
+        "severity": "high",
+        "evidence_quote": "Al Jazirah State, historically one of Sudan’s main agricultural production areas, has experienced damage to productive infrastructure, loss of assets, disrupted services and markets, displacement and continuing return movements.",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [
+      {
+        "category": "market_linkage",
+        "description": "生産者、バリューチェーン関連企業、消費者を接続することで、小規模農家の経済活動を支援する。",
+        "evidence_quote": "It will support connections between producers, value-chain enterprises and consumers, with particular attention to smallholder farming households",
+        "is_explicit": true
+      }
+    ],
+    "tags": [
+      "Sudan",
+      "Agriculture",
+      "Smallholder",
+      "WFP",
+      "Value Chain",
+      "Resilience"
+    ],
+    "source_url": "https://reliefweb.int/report/sudan/stakeholder-engagement-plan-khairat-sudan-transition-agriculture-recovery-and-resilience-project-p514272-september-2026",
+    "ai_confidence": 93,
+    "last_updated": "2026-12-22",
+    "coordinates": null
+  },
+  {
+    "id": "enhanced-smallholder-irrigatio",
+    "name": "Enhanced Smallholder Irrigation and Resilient Nutrition (ESIRN)",
+    "name_ja": "Enhanced Smallholder Irrigation and Resilient Nutrition (ESIRN)",
+    "country": [
+      "Zambia"
+    ],
+    "country_ja": [
+      "Zambia"
+    ],
+    "region": "Sub-Saharan Africa",
+    "flag": "🌍",
+    "implementer": "World Food Programme",
+    "start_year": null,
+    "end_year": null,
+    "status": "active",
+    "approach": [
+      "climate-smart",
+      "nutrition"
+    ],
+    "approach_ja": [
+      "climate-smart",
+      "nutrition"
+    ],
+    "target_crops": [],
+    "climate_relevance": "high",
+    "description_en": "The WFP in Zambia is supporting smallholder farmers through the ESIRN project by providing technical assistance in climate-smart agriculture and livelihood strengthening. Additionally, the WFP continues to collaborate with the government's social protection programmes to enhance food security.",
+    "description_ja": "WFPザンビア事務所は、ESIRNプロジェクトを通じて小規模農家に対し気候スマート農業や生計向上に向けた技術支援を行っている。また、ザンビア政府の社会保護プログラムと連携し、食料安全保障の強化を図っている。",
+    "outcomes": {
+      "income_change_pct": null,
+      "participants": null,
+      "key_result": "ESIRNプロジェクトを通じ、気候スマート農業の導入、生計の強化、世帯の回復力向上が進展した。"
+    },
+    "bottlenecks": [
+      {
+        "category": "climate_risk",
+        "description": "繰り返される気候ショック（干ばつや洪水）が、生計、食料安全保障、世帯の回復力を損なっている。",
+        "severity": "high",
+        "evidence_quote": "Zambia's humanitarian context continues to be shaped by recurrent climate shocks, with droughts and floods undermining livelihoods, food security, and household resilience.",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [
+      {
+        "category": "institutional_integration",
+        "description": "WFPが政府の社会保護プログラム（現金給付や食料支援など）と統合されたアプローチで連携している。",
+        "evidence_quote": "WFP is supporting the Government through an integrated approach that provides life-saving food and nutrition assistance, strengthens livelihoods and food systems, and enhances national capacities for emergency preparedness and shock-responsive social protection",
+        "is_explicit": true
+      }
+    ],
+    "tags": [
+      "Zambia",
+      "WFP",
+      "Smallholder Agriculture",
+      "Climate Resilience",
+      "ESIRN"
+    ],
+    "source_url": "https://reliefweb.int/report/zambia/wfp-zambia-country-brief-october-2026",
+    "ai_confidence": 88,
+    "last_updated": "2026-12-22",
+    "coordinates": null
+  },
+  {
+    "id": "contract-farming-pilot",
+    "name": "contract farming pilot",
+    "name_ja": "contract farming pilot",
+    "country": [
+      "Malawi"
+    ],
+    "country_ja": [
+      "Malawi"
+    ],
+    "region": "Sub-Saharan Africa",
+    "flag": "🌍",
+    "implementer": "WFP",
+    "start_year": null,
+    "end_year": null,
+    "status": "active",
+    "approach": [
+      "market-oriented",
+      "value-chain"
+    ],
+    "approach_ja": [
+      "market-oriented",
+      "value-chain"
+    ],
+    "target_crops": null,
+    "climate_relevance": "high",
+    "description_en": "WFP has launched a contract farming pilot in Malawi linking 100 smallholder farmers to buyers. This initiative is designed to strengthen resilience and food systems in the country.",
+    "description_ja": "WFPはマラウイにおいて、100名の小規模農家を買い手と結びつけるコントラクト・ファーミング（契約農業）のパイロットプロジェクトを開始しました。この取り組みは、食料システムとレジリエンスの強化を目的としています。",
+    "outcomes": {
+      "income_change_pct": null,
+      "participants": 100,
+      "key_result": "100名の小規模農家を買い手に結びつける契約農業のパイロットプロジェクトが立ち上がりました。"
+    },
+    "bottlenecks": [
+      {
+        "category": "climate_risk",
+        "description": "雨水依存の農業が主流であるマラウイでは、干ばつやサイクロンなどの気候ショックの影響を受けやすく、生活基盤が脆弱です。",
+        "severity": "high",
+        "evidence_quote": "With most livelihoods dependent on rainfed agriculture, communities are highly vulnerable to the effects of drought and cyclone-induced floods.",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [
+      {
+        "category": "market_linkage",
+        "description": "小規模農家と買い手を直接結びつけるコントラクト・ファーミングの手法を採用しています。",
+        "evidence_quote": "WFP launched a contract farming pilot linking 100 smallholder farmers to buyers",
+        "is_explicit": true
+      }
+    ],
+    "tags": [
+      "Malawi",
+      "WFP",
+      "smallholder farmers",
+      "contract farming",
+      "food systems"
+    ],
+    "source_url": "https://reliefweb.int/report/malawi/wfp-malawi-country-brief-october-2026",
+    "ai_confidence": 95,
+    "last_updated": "2026-12-22",
+    "coordinates": null
+  },
+  {
+    "id": "food-security-green-bonds",
+    "name": "Food Security Green Bonds",
+    "name_ja": "Food Security Green Bonds",
+    "country": [
+      "Thailand"
+    ],
+    "country_ja": [
+      "Thailand"
+    ],
+    "region": "Southeast Asia",
+    "flag": "🌍",
+    "implementer": "Food and Agriculture Organization of the United Nations (FAO)",
+    "start_year": null,
+    "end_year": null,
+    "status": "active",
+    "approach": [
+      "climate-smart",
+      "financial-inclusion"
+    ],
+    "approach_ja": [
+      "climate-smart",
+      "financial-inclusion"
+    ],
+    "target_crops": [],
+    "climate_relevance": "high",
+    "description_en": "The FAO is promoting the use of 'Food Security Green Bonds' to help smallholder farmers and agri-SMEs mobilize finance for the adoption of climate-smart agricultural practices. The report provides guidance to governments and financial institutions on issuing these bonds to bridge the financing gap in the agrifood sector.",
+    "description_ja": "FAOは、小規模農家や農業中小企業が気候変動に対応した農法を導入するための資金調達手段として、「食料安全保障グリーンボンド」の活用を推進しています。本報告書は、政府や金融機関に対し、民間投資を動員して農業分野の資金ギャップを埋めるための具体的なガイダンスを提供しています。",
+    "outcomes": {
+      "income_change_pct": null,
+      "participants": null,
+      "key_result": "FAOとパートナーは、気候変動に配慮した農法や技術の導入を加速させるため、食料安全保障グリーンボンドのモデルと評価基準を策定しました。"
+    },
+    "bottlenecks": [
+      {
+        "category": "financial_access",
+        "description": "小規模農家や農業中小企業は、気候変動対応型の農法を導入するために必要な資金調達において障壁に直面しています。",
+        "severity": "high",
+        "evidence_quote": "Smallholder farmers, small-scale producers, and small and medium-sized agricultural enterprises (agri-SMEs) often face barriers to accessing the finance needed to adopt climate-smart practices.",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [
+      {
+        "category": "public_private",
+        "description": "公的な金融手段を通じて民間投資を動員することが、農業分野の資金ギャップ解消に有効です。",
+        "evidence_quote": "Public-led financial instruments can help address this financing gap by mobilizing private and institutional investment through green bond markets",
+        "is_explicit": true
+      }
+    ],
+    "tags": [
+      "FAO",
+      "Green Bonds",
+      "Climate Finance",
+      "Smallholder farmers",
+      "Agri-SMEs",
+      "Thailand"
+    ],
+    "source_url": "https://reliefweb.int/report/thailand/fao-promotes-food-security-green-bonds-scale-finance-sustainable-climate-resilient-agrifood-systems",
+    "ai_confidence": 93,
+    "last_updated": "2026-12-22",
+    "coordinates": null
   }
 ]
