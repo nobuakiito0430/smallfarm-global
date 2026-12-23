@@ -2536,5 +2536,353 @@
     "ai_confidence": 93,
     "last_updated": "2026-12-22",
     "coordinates": null
+  },
+  {
+    "id": "agroforestry-project",
+    "name": "agroforestry project",
+    "name_ja": "agroforestry project",
+    "country": [
+      "Ghana"
+    ],
+    "country_ja": [
+      "Ghana"
+    ],
+    "region": "Sub-Saharan Africa",
+    "flag": "🌍",
+    "implementer": "WFP",
+    "start_year": null,
+    "end_year": null,
+    "status": "active",
+    "approach": [
+      "climate-smart"
+    ],
+    "approach_ja": [
+      "climate-smart"
+    ],
+    "target_crops": [],
+    "climate_relevance": "high",
+    "description_en": "The WFP Ghana Country Office implemented an agroforestry project funded by the Changing Lives Transformation Fund. As part of this initiative, 285,470 tree seedlings were distributed to 1,433 smallholder farmers to promote climate-smart agriculture.",
+    "description_ja": "WFPガーナ事務所は、Changing Lives Transformation Fundの資金提供を受け、アグロフォレストリープロジェクトを実施しました。本プロジェクトを通じて、気候スマート農業を促進するため、1,433名の小規模農家に合計285,470本の苗木が配布されました。",
+    "outcomes": {
+      "income_change_pct": null,
+      "participants": "1,433",
+      "key_result": "1,433名の小規模農家に対し、気候スマート農業と長期的な生計機会の促進を目的として、285,470本の苗木が配布されました。"
+    },
+    "bottlenecks": [],
+    "success_factors": [],
+    "tags": [
+      "Ghana",
+      "WFP",
+      "smallholder farmers",
+      "agroforestry",
+      "climate-smart agriculture"
+    ],
+    "source_url": "https://reliefweb.int/report/ghana/wfp-ghana-country-brief-august-2026",
+    "ai_confidence": 85,
+    "last_updated": "2026-12-23",
+    "coordinates": null
+  },
+  {
+    "id": "diem-monitoring-data-in-emerge",
+    "name": "DIEM-Monitoring (Data in Emergencies Monitoring)",
+    "name_ja": "DIEM-Monitoring (Data in Emergencies Monitoring)",
+    "country": [
+      "Afghanistan"
+    ],
+    "country_ja": [
+      "Afghanistan"
+    ],
+    "region": "South Asia",
+    "flag": "🌍",
+    "implementer": "Food and Agriculture Organization of the United Nations (FAO)",
+    "start_year": null,
+    "end_year": null,
+    "status": "active",
+    "approach": [
+      "input-market"
+    ],
+    "approach_ja": [
+      "input-market"
+    ],
+    "target_crops": [],
+    "climate_relevance": "medium",
+    "description_en": "The crisis in the Strait of Hormuz has disrupted supply chains in Afghanistan, leading to increased fertilizer prices that negatively impact smallholder farmers' access to inputs and production expectations. FAO's DIEM-Monitoring analysis examines these crisis-related effects on livelihoods alongside the potential influence of El Niño on agricultural production.",
+    "description_ja": "アフガニスタンにおいて、ホルムズ海峡の危機によるサプライチェーンの混乱が肥料価格の高騰を招き、小規模農家の投入資材へのアクセスや生産予測に悪影響を及ぼしている。FAOのモニタリング調査では、この危機による生計への影響と、エルニーニョ現象が農業生産に与える潜在的な影響について分析している。",
+    "outcomes": {
+      "income_change_pct": null,
+      "participants": null,
+      "key_result": "ホルムズ海峡の危機が肥料価格を通じて小規模農家の投入資材アクセスおよび生産予測に悪影響を及ぼしていることが判明した。"
+    },
+    "bottlenecks": [
+      {
+        "category": "input_market",
+        "description": "ホルムズ海峡の危機によるサプライチェーンの混乱が肥料価格を上昇させ、小規模農家の資材入手を困難にしている。",
+        "severity": "high",
+        "evidence_quote": "The ongoing Strait of Hormuz crisis has disrupted supply chains and affected the livelihoods of resource-poor agricultural households... particularly through the effects of fertilizer prices on access to inputs and production expectations.",
+        "is_explicit": true
+      },
+      {
+        "category": "climate_risk",
+        "description": "エルニーニョ現象が農業生産および食料安全保障に不確実な影響を与える可能性がある。",
+        "severity": "medium",
+        "evidence_quote": "The anticipated effects of El Niño may create additional challenges, although the phenomenon is typically beneficial to crop production in Afghanistan.",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [],
+    "tags": [
+      "Afghanistan",
+      "Fertilizer prices",
+      "Smallholder farmers",
+      "Supply chain",
+      "FAO",
+      "DIEM-Monitoring"
+    ],
+    "source_url": "https://reliefweb.int/report/afghanistan/afghanistan-effect-fertilizer-prices-input-access-and-product-expectations-diem-monitoring-august-2026",
+    "ai_confidence": 93,
+    "last_updated": "2026-12-23",
+    "coordinates": null
+  },
+  {
+    "id": "livelihood,-innovations,-food-",
+    "name": "Livelihood, Innovations, Food Security and Entrepreneurship (LIFE)",
+    "name_ja": "Livelihood, Innovations, Food Security and Entrepreneurship (LIFE)",
+    "country": [
+      "Liberia"
+    ],
+    "country_ja": [
+      "Liberia"
+    ],
+    "region": "Sub-Saharan Africa",
+    "flag": "🌍",
+    "implementer": "Concern Worldwide, Liberia Agency for Community Development (LACD), Community of Hope Agriculture Project (CHAP)",
+    "start_year": null,
+    "end_year": null,
+    "status": "active",
+    "approach": [
+      "market-oriented",
+      "climate-smart",
+      "financial-inclusion",
+      "nutrition"
+    ],
+    "approach_ja": [
+      "market-oriented",
+      "climate-smart",
+      "financial-inclusion",
+      "nutrition"
+    ],
+    "target_crops": [
+      "watermelon",
+      "okra",
+      "bitter ball",
+      "cucumber",
+      "peppers",
+      "eggplant",
+      "tomatoes",
+      "pumpkin",
+      "cassava"
+    ],
+    "climate_relevance": "high",
+    "description_en": "The LIFE programme in Liberia supports rural households in Grand Bassa and Rivercess counties by providing access to climate-smart agriculture, financial services, and improved market linkages. With a strong emphasis on women's participation and local partnerships, the initiative aims to enhance food security, income, and long-term resilience through sustainable food systems.",
+    "description_ja": "リベリアのGrand Bassa郡およびRivercess郡で実施されているLIFEプログラムは、小規模農家に対し気候変動に配慮した農業、金融サービス、市場アクセスの向上を支援しています。女性の参画を重視し、食料安全保障の強化と収入向上、および持続可能な地域システム構築を目指しています。",
+    "outcomes": {
+      "income_change_pct": null,
+      "participants": "5,002",
+      "key_result": "113の地域社会において、気候変動に配慮した農業や金融支援を通じて、5,002人の直接的な支援と22,000人以上の間接的な恩恵をもたらしている。"
+    },
+    "bottlenecks": [
+      {
+        "category": "market_access",
+        "description": "多くの農家が市場へのアクセスが制限されている。",
+        "severity": "high",
+        "evidence_quote": "many households depend on rain-fed smallholder farming and have limited access to markets, finance and services.",
+        "is_explicit": true
+      },
+      {
+        "category": "financial_access",
+        "description": "金融サービスへのアクセスが制限されている。",
+        "severity": "high",
+        "evidence_quote": "many households depend on rain-fed smallholder farming and have limited access to markets, finance and services.",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [
+      {
+        "category": "gender_mainstream",
+        "description": "女性の参画と役割を重視し、プログラムの活動の中心に据えている。",
+        "evidence_quote": "LIFE places particular emphasis on women’s participation, locally led delivery and partnership with Liberian organisations, recognising the central role women and local actors play in strengthening rural livelihoods.",
+        "is_explicit": true
+      },
+      {
+        "category": "institutional_integration",
+        "description": "現地の政府機関やNGOと連携し、国家システムとの整合性を図りつつ能力強化を行っている。",
+        "evidence_quote": "The programme also works closely with the Ministries of Health, Agriculture and Gender, helping align delivery with national systems while strengthening local partner capacity for long-term sustainability.",
+        "is_explicit": true
+      }
+    ],
+    "tags": [
+      "Liberia",
+      "Smallholder farmers",
+      "Food security",
+      "Climate-smart agriculture",
+      "Market linkages",
+      "Financial inclusion"
+    ],
+    "source_url": "https://reliefweb.int/report/liberia/livelihood-innovations-food-security-and-entrepreneurship-life-supporting-rural-households-liberia-strengthen-food-security-income-and-resilience",
+    "ai_confidence": 94,
+    "last_updated": "2026-12-23",
+    "coordinates": null
+  },
+  {
+    "id": "rapid-rural-transformation-rrt",
+    "name": "Rapid Rural Transformation (RRT) initiative",
+    "name_ja": "Rapid Rural Transformation (RRT) initiative",
+    "country": [
+      "Madagascar"
+    ],
+    "country_ja": [
+      "Madagascar"
+    ],
+    "region": "Sub-Saharan Africa",
+    "flag": "🌍",
+    "implementer": "Government of Japan, United Nations World Food Programme (WFP), Kyoto University (Graduate School of Energy Science), AMDA-MINDS",
+    "start_year": null,
+    "end_year": null,
+    "status": "active",
+    "approach": [
+      "climate-smart",
+      "nutrition",
+      "financial-inclusion"
+    ],
+    "approach_ja": [
+      "climate-smart",
+      "nutrition",
+      "financial-inclusion"
+    ],
+    "target_crops": [],
+    "climate_relevance": "high",
+    "description_en": "The Government of Japan and WFP established solar-powered agricultural hubs in Madagascar's Betioky district to support smallholder farmers in improving production and reducing post-harvest losses. The initiative also focuses on enhancing resilience to climate shocks through nutrition programs and entrepreneurship training for women.",
+    "description_ja": "日本政府とWFPは、マダガスカル南部のベティオキー地区で、太陽光発電を利用した農業ハブを設置し、小規模農家の食料生産とポストハーベスト損失の削減を支援している。また、女性の起業家訓練や栄養改善プログラムを通じて、農家の生計向上と気候変動に対するレジリエンス強化を図っている。",
+    "outcomes": {
+      "income_change_pct": null,
+      "participants": "1,989 smallholder farmers (for agricultural hubs); 1,200 women (for entrepreneurship/financial training)",
+      "key_result": "The agricultural hubs are enabling 1,989 smallholder farmers to produce more nutritious crops, reduce post-harvest losses and improve food security."
+    },
+    "bottlenecks": [
+      {
+        "category": "climate_risk",
+        "description": "深刻な干ばつや降雨不足により、農家の生計や食料安全保障が脅かされている。",
+        "severity": "high",
+        "evidence_quote": "The infrastructures and activities set up with the support from Japan are expected to support communities in southern Madagascar who face rainfall deficits and worsening drought amid strengthening El Niño conditions.",
+        "is_explicit": true
+      },
+      {
+        "category": "post_harvest",
+        "description": "収穫後の食品ロスが食料安全保障上の課題となっている。",
+        "severity": "medium",
+        "evidence_quote": "The agricultural solar hubs are equipped with irrigation pumps, food-processing machinery and equipment for income-generating activities. Alongside crop preservation materials, the hubs are enabling 1,989 smallholder farmers to produce more nutritious crops, reduce post-harvest losses",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [
+      {
+        "category": "public_private",
+        "description": "政府、国連機関、大学、NGOが連携し、技術提供や生計多様化を支援している。",
+        "evidence_quote": "This cooperation also benefits from collaboration with the Graduate School of Energy Science of Kyoto University... In addition, the Japanese NGO AMDA-MINDS contributes to the development of tilapia aquaculture, helping to diversify livelihoods",
+        "is_explicit": true
+      },
+      {
+        "category": "gender_mainstream",
+        "description": "女性への起業家・金融教育訓練を行い、家計所得やコミュニティの意思決定への参画を促進している。",
+        "evidence_quote": "More than 1,200 women have received entrepreneurship and financial education training, with participants using the skills to establish income-generating activities and contribute more actively to household incomes and community decision making.",
+        "is_explicit": true
+      }
+    ],
+    "tags": [
+      "Madagascar",
+      "WFP",
+      "Agriculture",
+      "Climate Resilience",
+      "Smallholder Farmers",
+      "Solar Energy"
+    ],
+    "source_url": "https://reliefweb.int/report/madagascar/japan-and-wfp-strengthen-nutrition-and-farming-southern-madagascar-world-food-programme",
+    "ai_confidence": 93,
+    "last_updated": "2026-12-23",
+    "coordinates": null
+  },
+  {
+    "id": "thrive-towards-holistic-resili",
+    "name": "THRIVE (Towards Holistic Resilience in Vulnerable Environments)",
+    "name_ja": "THRIVE (Towards Holistic Resilience in Vulnerable Environments)",
+    "country": [
+      "Kenya",
+      "Côte d'Ivoire"
+    ],
+    "country_ja": [
+      "Kenya",
+      "Côte d'Ivoire"
+    ],
+    "region": "Sub-Saharan Africa",
+    "flag": "🌍",
+    "implementer": "Acted, African Rangelands (AfRa), The Coca-Cola Foundation",
+    "start_year": null,
+    "end_year": null,
+    "status": "active",
+    "approach": [
+      "climate-smart",
+      "financial-inclusion",
+      "cooperative"
+    ],
+    "approach_ja": [
+      "climate-smart",
+      "financial-inclusion",
+      "cooperative"
+    ],
+    "target_crops": null,
+    "climate_relevance": "high",
+    "description_en": "In Kenya and Côte d'Ivoire, Acted is implementing the THRIVE program to support climate resilience and economic empowerment for pastoral and agropastoral communities. By strengthening women's self-help groups through financial management training and formalizing savings mechanisms, the project aims to improve livelihoods and food security.",
+    "description_ja": "ケニアとコートジボワールにおいて、ActedはTHRIVEプログラムを通じ、気候変動への適応と地域経済のエンパワーメントを支援しています。特に女性のセルフヘルプグループに対する財務管理トレーニングや貯蓄メカニズムの強化を通じて、生計回復と食料安全保障の改善を図っています。",
+    "outcomes": {
+      "income_change_pct": null,
+      "participants": "150 women (75 in Kenya, 75 in Cote d'Ivoire)",
+      "key_result": "女性のセルフヘルプグループに対し財務管理のトレーニングを実施し、貯蓄と貸付メカニズムを強化することで、家計の安定と教育費等の支払いを可能にした。"
+    },
+    "bottlenecks": [
+      {
+        "category": "financial_access",
+        "description": "グループ運営に関するルール（規約）が不在であったため、貸付の不履行時に資金を損失するリスクがあった。",
+        "severity": "high",
+        "evidence_quote": "Since there were no binding rules for our group, we did not have any established recovery measures for when one defaulted on their loans, leading us to lose our saved funds.",
+        "is_explicit": true
+      },
+      {
+        "category": "climate_risk",
+        "description": "極端な乾燥などの気候変動により農業生産が弱まり、高コストな食料市場への依存が高まっている。",
+        "severity": "high",
+        "evidence_quote": "Failed rainy season further weakened households’ livelihoods, undermined agricultural production, and increased dependence on costly food markets, exacerbating food insecurity across affected communities.",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [
+      {
+        "category": "gender_mainstream",
+        "description": "既存のコミュニティ貯蓄メカニズムを基盤とし、女性グループの組織化と財務教育を行うことで自律的な生計改善を促進した。",
+        "evidence_quote": "Building on these existing community savings mechanisms, Acted supported the strengthening and formalization of women’s SHG... participants received training in basic financial management, literacy, numeracy improving their capacity to manage and grow their savings collectively.",
+        "is_explicit": true
+      }
+    ],
+    "tags": [
+      "Climate-smart agriculture",
+      "Economic empowerment",
+      "Women's empowerment",
+      "Kenya",
+      "Cote d'Ivoire",
+      "Financial inclusion"
+    ],
+    "source_url": "https://reliefweb.int/report/kenya/building-communities-resilience-through-landscape-restoration-climate-smart-agriculture-and-economic-empowerment",
+    "ai_confidence": 90,
+    "last_updated": "2026-12-23",
+    "coordinates": null
   }
 ]

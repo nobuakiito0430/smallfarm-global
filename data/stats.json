@@ -1,17 +1,17 @@
 {
-  "total_projects": 38,
-  "total_countries": 18,
+  "total_projects": 43,
+  "total_countries": 21,
   "total_beneficiaries": 125088000,
   "total_beneficiaries_display": "1.3億",
   "avg_income_change_pct": 41,
   "total_papers": 0,
   "total_news": 4,
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "regions": {
-    "Sub-Saharan Africa": 14,
+    "Sub-Saharan Africa": 18,
     "Other": 9,
     "Multiple": 6,
-    "South Asia": 4,
+    "South Asia": 5,
     "Latin America": 2,
     "Southeast Asia": 2,
     "MENA": 1
@@ -21,6 +21,8 @@
     "World Bank": 3,
     "null": 3,
     "World Food Programme": 2,
+    "WFP": 2,
+    "Food and Agriculture Organization of the United Nations (FAO)": 2,
     "USAID": 1,
     "IFAD": 1,
     "M-Farm Ltd.": 1,
@@ -40,70 +42,71 @@
     "Ministry of Agriculture and Food Security (working with FAO)": 1,
     "United Kingdom": 1,
     "World Food Programme (WFP)": 1,
-    "WFP": 1,
-    "Food and Agriculture Organization of the United Nations (FAO)": 1
+    "Concern Worldwide, Liberia Agency for Community Development (LACD), Community of Hope Agriculture Project (CHAP)": 1,
+    "Government of Japan, United Nations World Food Programme (WFP), Kyoto University (Graduate School of Energy Science), AMDA-MINDS": 1,
+    "Acted, African Rangelands (AfRa), The Coca-Cola Foundation": 1
   },
   "bottleneck_frequency": {
-    "climate_risk": 12,
-    "market_access": 8,
+    "climate_risk": 15,
+    "market_access": 9,
+    "input_market": 7,
     "institutional": 7,
-    "input_market": 6,
+    "financial_access": 7,
     "scalability": 6,
     "knowledge_gap": 6,
-    "financial_access": 5,
-    "post_harvest": 2,
+    "post_harvest": 3,
     "gender": 2,
     "value-chain": 1
   },
   "success_factor_frequency": {
     "market_linkage": 15,
-    "institutional_integration": 9,
-    "public_private": 9,
+    "institutional_integration": 10,
+    "public_private": 10,
     "farmer_ownership": 7,
     "phased_scaleup": 6,
     "ict_use": 6,
-    "behavioral_change": 4,
-    "gender_mainstream": 2
+    "gender_mainstream": 5,
+    "behavioral_change": 4
   },
   "approaches": {
-    "market-oriented": 18,
-    "climate-smart": 14,
+    "market-oriented": 19,
+    "climate-smart": 18,
     "value-chain": 10,
-    "financial-inclusion": 6,
-    "input-market": 4,
+    "financial-inclusion": 9,
+    "input-market": 5,
     "digital": 4,
-    "nutrition": 2,
-    "cooperative": 1
+    "nutrition": 4,
+    "cooperative": 2
   },
   "timeline": [
     {
-      "date": "2026-12-22",
-      "title": "Emergency response to enhance resilience and mitigate climate-induced impacts on livelihoods, food and nutrition security of the most vulnerable households in Namibia (OSRO/NAM/024/JPN) データ更新",
-      "description": "ナミビアにおいてFAOは、脆弱な世帯のレジリエンスと生計向上を目的に、農業資材の提供、小規模園芸振興（SHEP）アプローチの導入、および技術指導を実施しました。...",
+      "date": "2026-12-23",
+      "title": "agroforestry project データ更新",
+      "description": "WFPガーナ事務所は、Changing Lives Transformation Fundの資金提供を受け、アグロフォレストリープロジェクトを実施しました。本プ...",
       "type": "update"
     },
     {
-      "date": "2026-12-22",
-      "title": "Resilient Agricultural Livelihoods Project (RALP) データ更新",
-      "description": "世界銀行は南スーダンに対し、小規模農家の食料安全保障と生計を支援する「Resilient Agricultural Livelihoods Project (R...",
+      "date": "2026-12-23",
+      "title": "DIEM-Monitoring (Data in Emergencies Monitoring) データ更新",
+      "description": "アフガニスタンにおいて、ホルムズ海峡の危機によるサプライチェーンの混乱が肥料価格の高騰を招き、小規模農家の投入資材へのアクセスや生産予測に悪影響を及ぼしている。...",
       "type": "update"
     },
     {
-      "date": "2026-12-22",
-      "title": "RESET Programme データ更新",
-      "description": "ウガンダのカラモジャ地域等では、乾燥による作物被害と難民居住地における土地不足が小規模農家の自立を阻害しており、食料支援が必要な状況が続いている。一部の降雨改善...",
+      "date": "2026-12-23",
+      "title": "Livelihood, Innovations, Food Security and Entrepreneurship (LIFE) データ更新",
+      "description": "リベリアのGrand Bassa郡およびRivercess郡で実施されているLIFEプログラムは、小規模農家に対し気候変動に配慮した農業、金融サービス、市場アク...",
       "type": "update"
     },
     {
-      "date": "2026-12-22",
-      "title": "WFP Côte d’Ivoire Women Adapt Project データ更新",
-      "description": "コートジボワール・ポロ地域において、気候変動による干ばつや気温上昇が雨水依存型の農業生産性を低下させている。特に女性農家は、土地、水、金融サービス、気候情報への...",
+      "date": "2026-12-23",
+      "title": "Rapid Rural Transformation (RRT) initiative データ更新",
+      "description": "日本政府とWFPは、マダガスカル南部のベティオキー地区で、太陽光発電を利用した農業ハブを設置し、小規模農家の食料生産とポストハーベスト損失の削減を支援している。...",
       "type": "update"
     },
     {
-      "date": "2026-12-22",
-      "title": "KHAIRAT (Sudan Transition to Agriculture Recovery and Resilience Project) データ更新",
-      "description": "KHAIRATプロジェクトは、スーダンのアル・ジャジーラ州において紛争で損傷した農業インフラやバリューチェーンを回復させることを目的としています。小規模農家を含...",
+      "date": "2026-12-23",
+      "title": "THRIVE (Towards Holistic Resilience in Vulnerable Environments) データ更新",
+      "description": "ケニアとコートジボワールにおいて、ActedはTHRIVEプログラムを通じ、気候変動への適応と地域経済のエンパワーメントを支援しています。特に女性のセルフヘルプ...",
       "type": "update"
     }
   ]
