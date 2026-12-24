@@ -2884,5 +2884,76 @@
     "ai_confidence": 90,
     "last_updated": "2026-12-23",
     "coordinates": null
+  },
+  {
+    "id": "fao-–-unhcr-joint-vision-for-d",
+    "name": "FAO – UNHCR Joint Vision for Durable Solutions and Rural Recovery in Ukraine",
+    "name_ja": "FAO – UNHCR Joint Vision for Durable Solutions and Rural Recovery in Ukraine",
+    "country": [
+      "Ukraine"
+    ],
+    "country_ja": [
+      "Ukraine"
+    ],
+    "region": "Other",
+    "flag": "🌍",
+    "implementer": "Food and Agriculture Organization of the United Nations (FAO), UN High Commissioner for Refugees (UNHCR)",
+    "start_year": null,
+    "end_year": null,
+    "status": "active",
+    "approach": [
+      "market-oriented",
+      "input-market"
+    ],
+    "approach_ja": [
+      "market-oriented",
+      "input-market"
+    ],
+    "target_crops": [],
+    "climate_relevance": "none",
+    "description_en": "FAO and UNHCR are partnering to support displaced and war-affected populations in Ukraine through integrated interventions in housing, agriculture, and livestock livelihoods. The initiative aims to restore self-reliance and rural recovery by addressing critical constraints faced by smallholder farmers and rural households.",
+    "description_ja": "FAOとUNHCRが連携し、ウクライナの避難民や戦争被災農家に対し、住居提供と農業・畜産を中心とした生計再建の支援を行う。小規模農家が直面する市場アクセスの障害や生産上の制約を特定し、持続可能な回復と自立を促す統合的アプローチをとる。",
+    "outcomes": {
+      "income_change_pct": null,
+      "participants": null,
+      "key_result": "FAOとUNHCRのパートナーシップにより、避難民の住居支援と農業・畜産を通じた生計再建を組み合わせた統合的支援体制が構築された。"
+    },
+    "bottlenecks": [
+      {
+        "category": "input_market",
+        "description": "高騰する農業資材コストが、農村部の回復を著しく阻害している。",
+        "severity": "high",
+        "evidence_quote": "rural recovery remains heavily constrained by frontline disruptions, high input costs, and widespread land contamination.",
+        "is_explicit": true
+      },
+      {
+        "category": "institutional",
+        "description": "前線での混乱や広範な土地汚染が、農村の回復を妨げている。",
+        "severity": "high",
+        "evidence_quote": "rural recovery remains heavily constrained by frontline disruptions, high input costs, and widespread land contamination.",
+        "is_explicit": true
+      }
+    ],
+    "success_factors": [
+      {
+        "category": "institutional_integration",
+        "description": "UNHCRの帰還予測モデルとFAOの農家データを統合することで、証拠に基づいた計画策定と介入を行う。",
+        "evidence_quote": "Interventions will be informed by UNHCR’s forecasting model on return dynamics and displacement trends and complemented by FAO’s data on the impact of the war and the status of farming households and smallholder producers",
+        "is_explicit": true
+      }
+    ],
+    "tags": [
+      "Ukraine",
+      "FAO",
+      "UNHCR",
+      "Smallholder farmers",
+      "Rural recovery",
+      "Livelihoods",
+      "Displacement"
+    ],
+    "source_url": "https://reliefweb.int/report/ukraine/fao-unhcr-joint-vision-durable-solutions-and-rural-recovery-ukraine-supporting-durable-solutions-through-housing-livelihoods-and-community-resilience-ukraine",
+    "ai_confidence": 90,
+    "last_updated": "2026-12-24",
+    "coordinates": null
   }
 ]

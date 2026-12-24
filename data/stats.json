@@ -1,15 +1,15 @@
 {
-  "total_projects": 43,
-  "total_countries": 21,
+  "total_projects": 44,
+  "total_countries": 22,
   "total_beneficiaries": 125088000,
   "total_beneficiaries_display": "1.3億",
   "avg_income_change_pct": 41,
   "total_papers": 0,
-  "total_news": 4,
-  "last_updated": "2026-12-23",
+  "total_news": 5,
+  "last_updated": "2026-12-24",
   "regions": {
     "Sub-Saharan Africa": 18,
-    "Other": 9,
+    "Other": 10,
     "Multiple": 6,
     "South Asia": 5,
     "Latin America": 2,
@@ -44,13 +44,14 @@
     "World Food Programme (WFP)": 1,
     "Concern Worldwide, Liberia Agency for Community Development (LACD), Community of Hope Agriculture Project (CHAP)": 1,
     "Government of Japan, United Nations World Food Programme (WFP), Kyoto University (Graduate School of Energy Science), AMDA-MINDS": 1,
-    "Acted, African Rangelands (AfRa), The Coca-Cola Foundation": 1
+    "Acted, African Rangelands (AfRa), The Coca-Cola Foundation": 1,
+    "Food and Agriculture Organization of the United Nations (FAO), UN High Commissioner for Refugees (UNHCR)": 1
   },
   "bottleneck_frequency": {
     "climate_risk": 15,
     "market_access": 9,
-    "input_market": 7,
-    "institutional": 7,
+    "input_market": 8,
+    "institutional": 8,
     "financial_access": 7,
     "scalability": 6,
     "knowledge_gap": 6,
@@ -60,7 +61,7 @@
   },
   "success_factor_frequency": {
     "market_linkage": 15,
-    "institutional_integration": 10,
+    "institutional_integration": 11,
     "public_private": 10,
     "farmer_ownership": 7,
     "phased_scaleup": 6,
@@ -69,16 +70,22 @@
     "behavioral_change": 4
   },
   "approaches": {
-    "market-oriented": 19,
+    "market-oriented": 20,
     "climate-smart": 18,
     "value-chain": 10,
     "financial-inclusion": 9,
-    "input-market": 5,
+    "input-market": 6,
     "digital": 4,
     "nutrition": 4,
     "cooperative": 2
   },
   "timeline": [
+    {
+      "date": "2026-12-24",
+      "title": "FAO – UNHCR Joint Vision for Durable Solutions and Rural Recovery in Ukraine データ更新",
+      "description": "FAOとUNHCRが連携し、ウクライナの避難民や戦争被災農家に対し、住居提供と農業・畜産を中心とした生計再建の支援を行う。小規模農家が直面する市場アクセスの障害...",
+      "type": "update"
+    },
     {
       "date": "2026-12-23",
       "title": "agroforestry project データ更新",
@@ -101,12 +108,6 @@
       "date": "2026-12-23",
       "title": "Rapid Rural Transformation (RRT) initiative データ更新",
       "description": "日本政府とWFPは、マダガスカル南部のベティオキー地区で、太陽光発電を利用した農業ハブを設置し、小規模農家の食料生産とポストハーベスト損失の削減を支援している。...",
-      "type": "update"
-    },
-    {
-      "date": "2026-12-23",
-      "title": "THRIVE (Towards Holistic Resilience in Vulnerable Environments) データ更新",
-      "description": "ケニアとコートジボワールにおいて、ActedはTHRIVEプログラムを通じ、気候変動への適応と地域経済のエンパワーメントを支援しています。特に女性のセルフヘルプ...",
       "type": "update"
     }
   ]

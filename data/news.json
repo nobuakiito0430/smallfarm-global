@@ -146,5 +146,23 @@
     ],
     "ai_confidence": 86,
     "analyzed_at": "2026-12-22T02:36:14.476790"
+  },
+  {
+    "title": "WFP Liberia Country Brief, December 2026",
+    "source": "ReliefWeb Agriculture",
+    "date": "2026-12-22",
+    "source_url": "https://reliefweb.int/report/liberia/wfp-liberia-country-brief-december-2026",
+    "summary_ja": "世界食糧計画（WFP）はリベリアの8つの郡において、2,850人の小規模農家に対し、気候変動に適応した農業活動の支援を実施した。この支援は、平和構築基金および末日聖徒イエス・キリスト教会による資金提供を受けて行われた。",
+    "summary_en": "The World Food Programme (WFP) supported 2,850 smallholder farmers across eight counties in Liberia through climate-smart agriculture activities. The initiatives were funded by the Peacebuilding Fund and The Church of Jesus Christ of Latter-day Saints.",
+    "tags": [
+      "Liberia",
+      "WFP",
+      "Smallholder farmers",
+      "Climate-smart agriculture"
+    ],
+    "bottlenecks": [],
+    "success_factors": [],
+    "ai_confidence": 83,
+    "analyzed_at": "2026-12-24T01:15:23.346102"
   }
 ]
